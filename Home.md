@@ -1,10 +1,10 @@
 # Reto COIL
 ## Integrantes: Juan David Cárdenas Rincón, Jonny Fabian Duarte Acosta, Juan José Guillen Sanabria, Pedro Daniel Yegros Castillo
 # Problemática
-¿Cómo se pueden reducir las complicaciones en el diagnóstico de un embarazo de alto riesgo y del feto durante el trabajo de parto en hospitales Latinoamericanos utilizando tecnologías 4.0?
+¿Cómo se pueden reducir las complicaciones en el diagnóstico de un embarazo de alto riesgo y del feto durante el trabajo de parto en hospitales Latinoamericanos utilizando tecnologías 4.0? [1]
 # Objetivos
 ## Objetivo general
-Proponer una solución basada en las tecnologías 4.0 para mejorar la monitorización remota de la embarazada de alto riesgo y del feto durante el trabajo de parto en hospitales de América Latina, que permita reducir las complicaciones y mejorar los resultados perinatales.
+Proponer una solución basada en las tecnologías 4.0 para mejorar la monitorización remota de la embarazada de alto riesgo y del feto durante el trabajo de parto en hospitales de América Latina, que permita reducir las complicaciones y mejorar los resultados perinatales [1].
 ## Objetivos específicos
 1. Analizar las necesidades de monitorización remota de las embarazadas de alto riesgo y los fetos durante el trabajo de parto en hospitales de América Latina.
 2. Desarrollar un sistema de monitorización remota basado en las tecnologías 4.0 que cumpla con las necesidades identificadas.
@@ -20,3 +20,4 @@ Debido el contexto en el que se está desarrollando esta problemática, se supon
 # Conclusiones
 # Desafíos
 # Referencias
+* [1] J.M.A López King, "Módulo COIL UCAP-Unisabana 2023-2".
