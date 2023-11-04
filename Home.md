@@ -10,7 +10,8 @@ Proponer una solución basada en las tecnologías 4.0 para mejorar la monitoriza
 2. Desarrollar un sistema de monitorización remota basado en las tecnologías 4.0 que cumpla con las necesidades identificadas.
 3. Evaluar la efectividad del sistema de monitorización remota en términos de su capacidad para reducir las complicaciones y mejorar los resultados perinatales.
 # Etapas de diseño
-1. Investigación y definición.
+## 1. Investigación y definición.
+Debido el contexto en el que se está desarrollando esta problemática, se supone un entorno basado en embarazos en los países Latinoamericanos. Teniendo en cuenta el objetivo de reducir complicaciones y prevenir partos prematuros ya sea que se presente por distintos factores relacionados a la salud, ya sea anomalías fetales, estilo de vida (Tabaco, alcohol y drogas) y factores importantes como la edad de la madre
 2. Conceptualización
 3. Diseño preliminar
 # Etapas de desarrollo
