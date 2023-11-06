@@ -24,6 +24,8 @@ Ahora, teniendo en cuenta que el objetivo principal es el desarrollo de una solu
 
 Cabe resaltar que, el manejo y diagnóstico de embarazos de alto riesgo y la atención correspondiente durante el trabajo de parto son cuestiones críticas en la salud, a pesar de los avances médicos y tecnológicos, la tasa alta de mortalidad en embarazos se atribuye en la atención efectiva de embarazos complicados, según la OMS, en 2020 al día murieron casi 800 mujeres por causas relacionadas al embarazo y partos [3].
 ## 3. Diseño preliminar
+Basado en los requerimientos planteados al objetivo de realizar una solución apoyada en tecnologías 4.0 que busque una oportunidad de mejora en torno a la monitorización remota de las mujeres embarazadas de alto riesgo y del feto durante el trabajo de parto en hospitales de América Latina, se propone un sistema de realidad aumentada que ayude a los médicos a tomar decisiones informadas en tiempo real, así mismo, permite la colaboración remota del embarazo, es decir que, además de tener distintas perspectivas, elimina la barrera del no poder colaborar con médicos donde sea que estén.
+Al tener un mejor registro y visualización de los datos biométricos de la madre y del feto, se tiene una poderosa herramienta que ayude a comprender mejor la salud y se realice una toma de decisiones informada, se tiene mayor información sobre las anomalías mejorando la atención al parto.
 # Etapas de desarrollo
 # Etapas de validación
 # Configuración experimental
