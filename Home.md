@@ -12,6 +12,8 @@ Proponer una solución basada en las tecnologías 4.0 para mejorar la monitoriza
 # Etapas de diseño
 ## 1. Investigación y definición.
 Debido el contexto en el que se está desarrollando esta problemática, se supone un entorno basado en embarazos en los países Latinoamericanos. Teniendo en cuenta el objetivo de reducir complicaciones y prevenir partos prematuros ya sea que se presente por distintos factores relacionados a la salud, ya sea anomalías fetales, estilo de vida (Tabaco, alcohol y drogas) y factores importantes como la edad de la madre.
+
+Así mismo, cabe resaltar que el problema se aborda durante el trabajo de parto. Además, existen distintas problemáticas que pueden alterar el trabajo de parto, como lo son las náuseas y vómitos persistentes, anemia, presión arterial alta [2].Así mismo, otro factor determinante es la reducción del flujo sanguíneo, ralentizando el crecimiento del feto y generando complicaciones que se traducen a posibilidad de preeclampsia [2].  
 ## 2. Conceptualización
 ## 3. Diseño preliminar
 # Etapas de desarrollo
