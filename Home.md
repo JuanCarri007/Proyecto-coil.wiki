@@ -69,6 +69,14 @@ Figura 2. Sensor de ultrasonido HC-SR04 [5]
 
 Figura 3. Oxímetro de pulso Ref A 320 [6]
 
+<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/e86815f1-d5b6-4068-97d1-dfabfc4ac773" width="250" height="250">
+
+Figura 4. Dinamómetro desechable [7]
+
+<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/2e18c1b2-994d-4f84-a5fe-f5473c4e872a" width="250" height="250">
+
+Figura 5. Electrodo desechable [8]
+
 </div>
 
 # Etapas de validación
@@ -82,3 +90,5 @@ Figura 3. Oxímetro de pulso Ref A 320 [6]
 * [4] https://tdelectronica.com/producto/sensores/sensor-de-pulso-cardiaco-tzt/
 * [5] https://www.tuvoltio.com/categorias/2-electronica/1770-sensor-ultrasonido-hc-sr04
 * [6] https://imcolmedica.com.co/product/oximetro-de-pulso-pulsoximetro-portatil-sensor-tipo-dedo-integrado-ref-a-320/
+* [7] https://www.hospimedica.es/cuidados-criticos/articles/294756088/dinamometro-desechable-mide-contracciones-uterinas.html
+* [8] https://image.made-in-china.com/202f0j00pZLlyQRKCvkH/Disposable-Medical-Adult-Non-Woven-ECG-Electrodes.webp
