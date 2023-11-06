@@ -33,7 +33,16 @@ El uso de sensores y la implementación de una aplicación de realidad aumentada
 Así mismo, la solución se refuerza con la inclusión de una página web, la cual permitirá un amplio acceso a la visualización de datos en tiempo real, con el fin de supervisar y analizar los datos recopilados por los sensores. Además, se realiza la incorporación de un sistema de inteligencia artificial, el cual se considera crucial para mejorar la detección temprana de problemas, encargándose de analizar los datos recopilados y establecer patrones, generando un sistema de alarmas y notificaciones automáticas cada que se detecte un registro anormal, asegurando así una respuesta oportuna.
 
 La implementación de sensores, realidad aumentada, una plataforma web y un sistema de inteligencia artificial crean un sistema integral de monitoreo y alerta que mejora la seguridad de las embarazadas de alto riesgo y de los fetos, disminuyendo la probabilidad de complicaciones y contribuyendo a un mejor pronóstico en los hospitales de América Latina.
+
 # Etapas de desarrollo
+Para comenzar con la etapa de desarrollo de la solución, se definieron los componentes necesarios para la implementación:
+Primero se definieron los valores para definir estadísticas importantes en el proceso:
+> * Contracciones de la madre.
+> * Temperatura corporal.
+> * Ritmo cardiaco.
+> * Oxígeno en sangre.
+> * Posición del bebé.
+> * Tiempo de parto.
 # Etapas de validación
 # Configuración experimental
 # Conclusiones
