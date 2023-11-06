@@ -15,7 +15,12 @@ Debido el contexto en el que se está desarrollando esta problemática, se supon
 
 Así mismo, cabe resaltar que el problema se aborda durante el trabajo de parto. Además, existen distintas problemáticas que pueden alterar el trabajo de parto, como lo son las náuseas y vómitos persistentes, anemia, presión arterial alta [2].Así mismo, otro factor determinante es la reducción del flujo sanguíneo, ralentizando el crecimiento del feto y generando complicaciones que se traducen a posibilidad de preeclampsia [2].  
 ## 2. Conceptualización
-Ahora, teniendo en cuenta que el objetivo principal es el desarrollo de una solución que mejore la monitorización remota en embarazos de alto riesgo durante el trabajo de parto
+Ahora, teniendo en cuenta que el objetivo principal es el desarrollo de una solución que mejore la monitorización remota en embarazos de alto riesgo durante el trabajo de parto se definieron distintas variables a controlar para el diseño de la solución:
+> * Frecuencia cardiaca del feto y de la madre.
+> * Presión sanguínea.
+> * Posición del bebé.
+> * Contracciones.
+> * Oxígeno en sangre.
 ## 3. Diseño preliminar
 # Etapas de desarrollo
 # Etapas de validación
