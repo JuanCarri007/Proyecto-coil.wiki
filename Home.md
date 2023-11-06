@@ -53,6 +53,8 @@ https://www.tuvoltio.com/categorias/2-electronica/1770-sensor-ultrasonido-hc-sr0
 https://imcolmedica.com.co/product/oximetro-de-pulso-pulsoximetro-portatil-sensor-tipo-dedo-integrado-ref-a-320/
 * **Dinamómetro de contracciones uterinas**
 https://www.hospimedica.es/cuidados-criticos/articles/294756088/dinamometro-desechable-mide-contracciones-uterinas.html
+* **Electrodo desechable**
+https://aleno.com.co/producto/electrodo-multifuncion-desechable-adulto-f7952-fiab/
 # Etapas de validación
 # Configuración experimental
 # Conclusiones
