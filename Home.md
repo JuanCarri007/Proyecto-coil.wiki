@@ -20,7 +20,8 @@ Ahora, teniendo en cuenta que el objetivo principal es el desarrollo de una solu
 > * Presión sanguínea.
 > * Posición del bebé.
 > * Contracciones.
-> * Oxígeno en sangre.<
+> * Oxígeno en sangre.
+
 Cabe resaltar que, el manejo y diagnóstico de embarazos de alto riesgo y la atención correspondiente durante el trabajo de parto son cuestiones críticas en la salud, a pesar de los avances médicos y tecnológicos, la tasa alta de mortalidad en embarazos se atribuye en la atención efectiva de embarazos complicados, según la OMS, en 2020 al día murieron casi 800 mujeres por causas relacionadas al embarazo y partos [3].
 ## 3. Diseño preliminar
 # Etapas de desarrollo
