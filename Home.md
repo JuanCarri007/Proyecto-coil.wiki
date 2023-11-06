@@ -21,6 +21,7 @@ Ahora, teniendo en cuenta que el objetivo principal es el desarrollo de una solu
 > * Posición del bebé.
 > * Contracciones.
 > * Oxígeno en sangre.
+Cabe resaltar que, el manejo y diagnóstico de embarazos de alto riesgo y la atención correspondiente durante el trabajo de parto son cuestiones críticas en la salud, a pesar de los avances médicos y tecnológicos, la tasa alta de mortalidad en embarazos se atribuye en la atención efectiva de embarazos complicados, según la OMS, en 2020 al día murieron casi 800 mujeres por causas relacionadas al embarazo y partos [3].
 ## 3. Diseño preliminar
 # Etapas de desarrollo
 # Etapas de validación
@@ -29,3 +30,5 @@ Ahora, teniendo en cuenta que el objetivo principal es el desarrollo de una solu
 # Desafíos
 # Referencias
 * [1] J.M.A López King, "Módulo COIL UCAP-Unisabana 2023-2".
+* [2] https://espanol.nichd.nih.gov/salud/temas/pregnancy/informacion/complicaciones
+* [3] https://www.who.int/es/news-room/fact-sheets/detail/maternal-mortality
