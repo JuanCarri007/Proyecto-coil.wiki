@@ -59,9 +59,15 @@ https://aleno.com.co/producto/electrodo-multifuncion-desechable-adulto-f7952-fia
 
 <img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/665e3846-9550-415d-a3e4-e783d6a188a2" width="250" height="250">
 
+Figura 1. Sensor de pulso cardiaco TZT [4]
+
 <img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/dbffee0b-5bcf-43d3-ad72-44bbb14c1bce" width="250" height="250">
 
+Figura 2. Sensor de ultrasonido HC-SR04 [5]
+
 <img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/033f5cf3-4a2e-4d6e-ba2b-1d398026bee3" width="250" height="250">
+
+Figura 3. Oxímetro de pulso Ref A 320 [6]
 
 </div>
 
@@ -73,3 +79,6 @@ https://aleno.com.co/producto/electrodo-multifuncion-desechable-adulto-f7952-fia
 * [1] J.M.A López King, "Módulo COIL UCAP-Unisabana 2023-2".
 * [2] https://espanol.nichd.nih.gov/salud/temas/pregnancy/informacion/complicaciones
 * [3] https://www.who.int/es/news-room/fact-sheets/detail/maternal-mortality
+* [4] https://tdelectronica.com/producto/sensores/sensor-de-pulso-cardiaco-tzt/
+* [5] https://www.tuvoltio.com/categorias/2-electronica/1770-sensor-ultrasonido-hc-sr04
+* [6] https://imcolmedica.com.co/product/oximetro-de-pulso-pulsoximetro-portatil-sensor-tipo-dedo-integrado-ref-a-320/
