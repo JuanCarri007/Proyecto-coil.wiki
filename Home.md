@@ -57,15 +57,15 @@ https://www.hospimedica.es/cuidados-criticos/articles/294756088/dinamometro-dese
 https://aleno.com.co/producto/electrodo-multifuncion-desechable-adulto-f7952-fiab/
 <div align="center">
 
-<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/665e3846-9550-415d-a3e4-e783d6a188a2" width="50" height="50">
+<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/665e3846-9550-415d-a3e4-e783d6a188a2" width="250" height="250">
 
 Figura 1. Sensor de pulso cardiaco TZT [4]
 
-<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/dbffee0b-5bcf-43d3-ad72-44bbb14c1bce" width="50" height="50">
+<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/dbffee0b-5bcf-43d3-ad72-44bbb14c1bce" width="250" height="250">
 
 Figura 2. Sensor de ultrasonido HC-SR04 [5]
 
-<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/033f5cf3-4a2e-4d6e-ba2b-1d398026bee3" width="50" height="50">
+<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/033f5cf3-4a2e-4d6e-ba2b-1d398026bee3" width="250" height="250">
 
 Figura 3. Oxímetro de pulso Ref A 320 [6]
 
