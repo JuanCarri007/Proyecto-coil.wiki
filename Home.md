@@ -45,16 +45,11 @@ Primero se definieron los valores para definir estadísticas importantes en el p
 > * Tiempo de parto.
 
 Posteriormente, se definieron los sensores comerciales que suplan las necesidades:
-* **Sensor de pulso cardiaco TZT**
-https://tdelectronica.com/producto/sensores/sensor-de-pulso-cardiaco-tzt/
-* **Sensor de ultrasonido HC-SR04**
-https://www.tuvoltio.com/categorias/2-electronica/1770-sensor-ultrasonido-hc-sr04
-* **Oxímetro de pulso Ref A 320**
-https://imcolmedica.com.co/product/oximetro-de-pulso-pulsoximetro-portatil-sensor-tipo-dedo-integrado-ref-a-320/
-* **Dinamómetro de contracciones uterinas**
-https://www.hospimedica.es/cuidados-criticos/articles/294756088/dinamometro-desechable-mide-contracciones-uterinas.html
-* **Electrodo desechable**
-https://aleno.com.co/producto/electrodo-multifuncion-desechable-adulto-f7952-fiab/
+> * Sensor de pulso cardiaco TZT
+> * Sensor de ultrasonido HC-SR04
+> * Oxímetro de pulso Ref A 320
+> * Dinamómetro de contracciones uterinas
+> * Electrodo desechable
 <div align="center">
 
 <img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/665e3846-9550-415d-a3e4-e783d6a188a2" width="250" height="250">
