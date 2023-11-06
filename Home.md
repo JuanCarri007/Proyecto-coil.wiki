@@ -29,6 +29,10 @@ Basado en los requerimientos planteados al objetivo de realizar una solución ap
 Al tener un mejor registro y visualización de los datos biométricos de la madre y del feto, se tiene una poderosa herramienta que ayude a comprender mejor la salud y se realice una toma de decisiones informada, se tiene mayor información sobre las anomalías mejorando la atención al parto.
 
 El uso de sensores y la implementación de una aplicación de realidad aumentada ofrecen una solución que mejora el diagnóstico y la atención en los embarazos de alto riesgo durante el trabajo de parto. Los sensores permiten la recolección de datos como la frecuencia cardiaca fetal, contracciones uterinas y otros indicadores vitales tanto de la madre como del feto. En este contexto, proporciona a los profesionales de la salud una herramienta visual e interactiva que les permite acceder a los datos en tiempo real de manera más intuitiva y precisa.
+
+Así mismo, la solución se refuerza con la inclusión de una página web, la cual permitirá un amplio acceso a la visualización de datos en tiempo real, con el fin de supervisar y analizar los datos recopilados por los sensores. Además, se realiza la incorporación de un sistema de inteligencia artificial, el cual se considera crucial para mejorar la detección temprana de problemas, encargándose de analizar los datos recopilados y establecer patrones, generando un sistema de alarmas y notificaciones automáticas cada que se detecte un registro anormal, asegurando así una respuesta oportuna.
+
+La implementación de sensores, realidad aumentada, una plataforma web y un sistema de inteligencia artificial crea un sistema integral de monitoreo y alerta que mejora la seguridad de las embarazadas de alto riesgo y de los fetos, disminuyendo la probabilidad de complicaciones y contribuyendo a un mejor pronóstico en los hospitales de América Latina.
 # Etapas de desarrollo
 # Etapas de validación
 # Configuración experimental
