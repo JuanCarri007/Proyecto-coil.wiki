@@ -55,6 +55,13 @@ https://imcolmedica.com.co/product/oximetro-de-pulso-pulsoximetro-portatil-senso
 https://www.hospimedica.es/cuidados-criticos/articles/294756088/dinamometro-desechable-mide-contracciones-uterinas.html
 * **Electrodo desechable**
 https://aleno.com.co/producto/electrodo-multifuncion-desechable-adulto-f7952-fiab/
+
+![image](https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/665e3846-9550-415d-a3e4-e783d6a188a2)
+
+![image](https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/dbffee0b-5bcf-43d3-ad72-44bbb14c1bce)
+
+![image](https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/033f5cf3-4a2e-4d6e-ba2b-1d398026bee3)
+
 # Etapas de validación
 # Configuración experimental
 # Conclusiones
