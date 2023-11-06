@@ -75,6 +75,8 @@ Figura 5. Electrodo desechable [8]
 </div>
 
 # Etapas de validación
+
+En el siguiente link se podrá acceder a la página web en donde se encuentra la solución planteada: [Solución](https://coil-cbaeb.web.app/)
 # Configuración experimental
 # Conclusiones
 # Desafíos
