@@ -74,13 +74,13 @@ Figura 5. Electrodo desechable [8]
 
 </div>
 
-La monitorización cardíaca fetal electrónica es crucial a lo largo de las tres etapas fundamentales: el embarazo, el trabajo de parto y el parto. Ofrece información valiosa sobre el bienestar del feto y permite la detección temprana de posibles complicaciones. Además, evalúa la intensidad y duración de las contracciones uterinas, lo que mejora el seguimiento de la madre en trabajo de parto.
+La monitorización cardíaca fetal electrónica es crucial a lo largo de las tres etapas fundamentales: el embarazo, el trabajo de parto y el parto. Ofrece información valiosa sobre el bienestar del feto y permite la detección temprana de posibles complicaciones. Además, evalúa la intensidad y duración de las contracciones uterinas, lo que mejora el seguimiento de la madre en trabajo de parto [X].
 
-La monitorización fetal externa se puede llevar a cabo de varias maneras, ya sea mediante estetoscopios especializados o sensores planos colocados en el abdomen de la madre. Estos sensores utilizan ultrasonido para registrar la frecuencia cardíaca fetal y medir las contracciones uterinas. La información recopilada se representa en sonidos audibles o gráficos, lo que permite una evaluación precisa de la salud del feto.
+La monitorización fetal externa se puede llevar a cabo de varias maneras, ya sea mediante estetoscopios especializados o sensores planos colocados en el abdomen de la madre. Estos sensores utilizan ultrasonido para registrar la frecuencia cardíaca fetal y medir las contracciones uterinas. La información recopilada se representa en sonidos audibles o gráficos, lo que permite una evaluación precisa de la salud del feto [X].
 
-Sin embargo, la monitorización externa tiene limitaciones en la detección de la salud fetal durante la inmovilidad. Para superar esta limitación, se combina con la ecografía fetal en ciertas ocasiones, lo que proporciona una visión más completa de la condición del feto.
+Sin embargo, la monitorización externa tiene limitaciones en la detección de la salud fetal durante la inmovilidad. Para superar esta limitación, se combina con la ecografía fetal en ciertas ocasiones, lo que proporciona una visión más completa de la condición del feto [X].
 
-Además, la oximetría de pulso se realiza en áreas como dedos o lóbulos de la oreja para medir la saturación de oxígeno en la sangre del feto. Esta técnica utiliza haces de luz para detectar la absorción de luz en sangre oxigenada o desoxigenada, lo que brinda información crucial sobre la oxigenación del feto durante el proceso de gestación y parto.
+Además, la oximetría de pulso se realiza en áreas como dedos o lóbulos de la oreja para medir la saturación de oxígeno en la sangre del feto. Esta técnica utiliza haces de luz para detectar la absorción de luz en sangre oxigenada o desoxigenada, lo que brinda información crucial sobre la oxigenación del feto durante el proceso de gestación y parto [X].
 
 # Etapas de validación
 Por el propósito de evaluar el método de envío de información en un entorno simulado, se llevó a cabo la siguiente simulación: 
