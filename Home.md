@@ -116,6 +116,13 @@ Adicionalmente, en la aplicación de realidad aumentada se tienen programadas di
 
 En el siguiente link se podrá acceder a la página web en donde se encuentra la solución planteada: [Solución](https://coil-cbaeb.web.app/)
 # Configuración experimental
+
+<div align="center">
+
+<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/ffeef80e-7f67-4b76-8f04-61817aeb4595">
+
+</div>
+
 # Conclusiones
 # Desafíos
 # Referencias
