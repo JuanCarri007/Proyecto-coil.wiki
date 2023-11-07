@@ -94,10 +94,14 @@ Figura 6. Diagrama de simulación de envío de datos
 
 Adicionalmente, se llevó a cabo la simulación en packet tracer, en la cual el sensor capta una señal, la cual es enviada a la placa donde se transmiten los datos a un led y a una laptop, va conectada a un router en el que solo pueden acceder usuarios autorizados. Los mensajes se mandan de la laptop al router pero no del router a la laptop evitando así accesos no autorizados, luego los datos pasan a un modem y de este a la nube y el los servidores donde estará almacenado. 
 
-A continuación se puede acceder a los documentos de descarga, en donde se encuentra Simulacion.pkt
+A continuación se puede acceder a los documentos de descarga, en donde se encuentra: Simulacion.pkt
 [Archivos](https://www.dropbox.com/scl/fo/o92ggcelcpf706358zozu/h?rlkey=9i8bctpha7x8qdekpbxv0hfi2&dl=0)
 
-Ahora, como se mencionó anteriormente, la solución implementada representa 2 aplicativos y un sistema de inteligencia artificial que notifique al médico sobre posibles alteraciones a la salud, con el propósito inicial de tomar medidas correctivas en un tiempo justo.
+Ahora, como se mencionó anteriormente, la solución implementada presenta 2 aplicativos y un sistema de inteligencia artificial que notifique al médico sobre posibles alteraciones a la salud, con el propósito inicial de tomar medidas correctivas en un tiempo justo.
+
+En el siguiente link se podrá acceder a la página web en donde se encuentra la solución planteada: [Solución](https://coil-cbaeb.web.app/)
+
+A continuación se puede ver la interfaz principal del aplicativo web:
 
 <div align="center">
 
@@ -107,7 +111,7 @@ Figura 7. Interfaz principal página web
 
 </div>
 
-Adicionalmente, en la aplicación de realidad aumentada se tienen programadas distintas interfaces:
+Adicionalmente, en la aplicación de realidad aumentada se visualizan distintas interfaces:
 
 <div align="center">
 
@@ -125,7 +129,6 @@ Figura 10. Interfaz sistema de alerta AR App
 
 </div>
 
-En el siguiente link se podrá acceder a la página web en donde se encuentra la solución planteada: [Solución](https://coil-cbaeb.web.app/)
 # Configuración experimental
 
 <div align="center">
