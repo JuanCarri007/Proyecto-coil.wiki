@@ -94,6 +94,15 @@ Adicionalmente, se llevó a cabo la simulación en packet tracer, en la cual el 
 
 [Archivos](https://www.dropbox.com/scl/fo/o92ggcelcpf706358zozu/h?rlkey=9i8bctpha7x8qdekpbxv0hfi2&dl=0)
 
+Ahora, como se mencionó anteriormente, la solución implementada representa 2 aplicativos y un sistema de inteligencia artificial que notifique al médico sobre posibles alteraciones a la salud, con el propósito inicial de tomar medidas correctivas en un tiempo justo.
+
+<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/d853f668-2821-4d47-add4-0c9cd990ae99">
+
+Adicionalmente, en la aplicación de realidad aumentada se tienen programadas distintas interfaces:
+
+<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/f148f816-1101-4aca-be6f-5a89cf5027c2">
+
+
 En el siguiente link se podrá acceder a la página web en donde se encuentra la solución planteada: [Solución](https://coil-cbaeb.web.app/)
 # Configuración experimental
 # Conclusiones
