@@ -141,8 +141,12 @@ Figura 11. Diagrama de infraestructura
 
 En la figura 11 se muestra el diagrama de infraestructura, el cual consiste inicialmente en el envío de información por medio analógico de parte de los sensores hacia un arduino uno. Posteriormente, el Arduino se conecta a la red a través de una interfaz de red Wi-Fi. Una vez conectado, el Arduino crea un socket, el cual se utiliza para enviar datos al socket del application server, el cual escucha las peticiones, al recibir una solicitud de entrada, la acepta y comienza la recepción de datos de los sensores. Cabe resaltar que el almacenamiento de datos se realiza en el DB Server. Luego, se crea una solicitud a la API, la cual procesa la información y envía una respuesta al firewall con el fin de garantizar la integridad de los datos, además, del lado del aplicativo web cuenta con certificados SSL/TLS y del aplicativo AR cuenta con cifrado de datos, los cuales posteriormente se dirigen a la nube para ser accedido por los clientes.
 
-# Conclusiones
 # Desafíos
+* Un desafío crucial durante la elaboración del proyecto se encontró a la hora de la comunicación, ya que al ser un trabajo con distintas universidades, los temas de organización del tiempo y coordinación fueron complejos de manejar.
+* Así mismo, otro desafío importante se encontró en la adquisición de nuevo conocimiento tanto para la Universidad de Paraguay como la de Colombia, dado que no se tenía una experiencia previa en el campo de la biomedicina, así mismo, para algunos integrantes del grupo internacional no tenían conocimientos sobre el desarrollo web o infraestructura.
+# Conclusiones
+* Para iniciar, se puede concluir que la solución presentada suple correctamente con los requerimientos presentados al inicio del proyecto, integrando tecnologías 4.0 de manera efectiva para abordar el problema.
+* Así mismo, se considera un éxito el trabajo colaborativo internacional, el aplicar diferentes enfoques y perspectivas para la resolución de problemas desde distintas ramas de la ingeniería permitió el desarrollo de una solución acertada.
 # Referencias
 * [1] J.M.A López King, "Módulo COIL UCAP-Unisabana 2023-2".
 * [2] "¿Cuáles son algunas complicaciones comunes del embarazo?", Eunice Kennedy Shriver National Institute of Child Health and Human Development, 21 de abril de 2021. https://espanol.nichd.nih.gov/salud/temas/pregnancy/informacion/complicaciones
