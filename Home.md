@@ -135,6 +135,8 @@ Figura 11. Diagrama de infraestructura
 
 </div>
 
+En la figura 11 se muestra el diagrama de infraestructura, el cual consiste inicialmente en el envío de información por medio analógico de parte de los sensores hacia un arduino uno. Posteriormente, el Arduino se conecta a la red a través de una interfaz de red Wi-Fi. Una vez conectado, el Arduino crea un socket, el cual se utiliza para enviar datos al socket del application server, el cual escucha las peticiones, al recibir una solicitud de entrada, la acepta y comienza la recepción de datos de los sensores. Cabe resaltar que el almacenamiento de datos se realiza en el DB Server. Luego, se crea una solicitud a la API, la cual procesa la información y envía una respuesta al firewall con el fin de garantizar la integridad de los datos, además, del lado del aplicativo web cuenta con certificados SSL/TLS y del aplicativo AR cuenta con cifrado de datos, los cuales posteriormente se dirigen a la nube para ser accedido por los clientes.
+
 # Conclusiones
 # Desafíos
 # Referencias
