@@ -75,6 +75,12 @@ Figura 5. Electrodo desechable [8]
 </div>
 
 # Etapas de validación
+Por el propósito de evaluar el método de envío de información en un entorno simulado, se llevó a cabo la siguiente simulación: 
+<div align="center">
+ 
+<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/f9ce4edf-af0b-438a-b62e-21adbb9d9979">
+
+</div>
 
 En el siguiente link se podrá acceder a la página web en donde se encuentra la solución planteada: [Solución](https://coil-cbaeb.web.app/)
 # Conclusiones
