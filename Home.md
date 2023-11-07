@@ -151,6 +151,17 @@ En la figura 11 se muestra el diagrama de infraestructura, el cual consiste inic
 # Conclusiones
 * Para iniciar, se puede concluir que la solución presentada suple correctamente con los requerimientos presentados al inicio del proyecto, integrando tecnologías 4.0 de manera efectiva para abordar el problema.
 * Así mismo, se considera un éxito el trabajo colaborativo internacional, el aplicar diferentes enfoques y perspectivas para la resolución de problemas desde distintas ramas de la ingeniería permitió el desarrollo de una solución acertada.
+
+# Acta de reunión
+
+<div align="center">
+
+<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/80284dd8-1f66-41a2-a39f-b0d64c3375a6">
+
+Figura 12. Acta de reunión
+
+</div>
+
 # Referencias
 * [1] J.M.A López King, "Módulo COIL UCAP-Unisabana 2023-2".
 * [2] "¿Cuáles son algunas complicaciones comunes del embarazo?", Eunice Kennedy Shriver National Institute of Child Health and Human Development, 21 de abril de 2021. https://espanol.nichd.nih.gov/salud/temas/pregnancy/informacion/complicaciones
