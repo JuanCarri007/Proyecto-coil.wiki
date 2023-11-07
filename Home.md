@@ -74,6 +74,18 @@ Figura 5. Electrodo desechable [8]
 
 </div>
 
+La monitorización cardíaca fetal electrónica despliega su utilidad a lo largo de tres etapas cruciales: el periodo gestacional, el trabajo de parto y el propio parto. Esta tecnología se erige como un valioso recurso para la observación detenida de la frecuencia cardíaca del feto, arrojando luz sobre su bienestar y detectando posibles complicaciones. Además, su capacidad de evaluar la duración y la intensidad de las contracciones uterinas añade una dimensión esencial al seguimiento de la madre en trabajo de parto. 
+
+La frecuencia cardíaca del bebé se erige como un indicador clave de su salud, permitiendo a los profesionales de la salud identificar señales tempranas de bienestar o eventuales problemas, lo que otorga una tranquilidad invaluable a las futuras madres y garantiza un enfoque proactivo en la atención obstétrica.
+
+La monitorización fetal externa se puede llevar a cabo mediante diferentes métodos. En una de las modalidades, se utilizan dispositivos especializados, como un estetoscopio diseñado para captar los latidos cardíacos del feto. Sin embargo, en la actualidad, es más común emplear una técnica que implica el uso de dos sensores planos colocados sobre el abdomen de la madre mediante cinturones elásticos. Uno de estos sensores utiliza ondas sonoras reflejadas, conocidas como ultrasonido, para registrar la frecuencia cardíaca del feto, mientras que el otro sensor mide la duración y la intensidad de las contracciones uterinas. Estos sensores están conectados a una sofisticada máquina que recopila y registra minuciosamente los datos obtenidos. 
+
+La información relativa a los latidos del corazón del bebé puede manifestarse en forma de sonidos perceptibles, como pitidos, o plasmarse en un gráfico detallado, lo que permite un seguimiento preciso y una evaluación minuciosa de la salud del feto durante el proceso de gestación y parto.
+
+La monitorización externa, en una cardiotocografía en reposo, registra la frecuencia cardíaca del bebé en momentos de movimiento y reposo. Sin embargo, su capacidad para evaluar la salud fetal durante la inmovilidad puede ser limitada, lo que puede reducir su eficacia. La combinación con ecografía fetal puede superar esta limitación, proporcionando una visión más completa.
+
+La medición de la oximetría de pulso implica la colocación de un pequeño dispositivo similar a una abrazadera en áreas como un dedo de la mano, el lóbulo de la oreja o el dedo del pie. Este dispositivo utiliza haces de luz para atravesar la sangre y calibrar la cantidad de oxígeno, detectando los cambios en la absorción de luz en sangre, ya sea oxigenada o desoxigenada.
+
 # Etapas de validación
 Por el propósito de evaluar el método de envío de información en un entorno simulado, se llevó a cabo la siguiente simulación: 
 <div align="center">
