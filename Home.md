@@ -82,7 +82,11 @@ Por el propósito de evaluar el método de envío de información en un entorno 
 
 </div>
 
+Adicionalmente, se llevó a cabo la simulación en packet tracer, en la cual el sensor capta una señal, la cual es enviada a la placa donde se transmiten los datos a un led y a una laptop, va conectada a un router en el que solo pueden acceder usuarios autorizados. Los mensajes se mandan de la laptop al router pero no del router a la laptop evitando así accesos no autorizados, luego los datos pasan a un modem y de este a la nube y el los servidores donde estará almacenado. 
+[Archivos](https://www.dropbox.com/scl/fo/o92ggcelcpf706358zozu/h?rlkey=9i8bctpha7x8qdekpbxv0hfi2&dl=0)
+
 En el siguiente link se podrá acceder a la página web en donde se encuentra la solución planteada: [Solución](https://coil-cbaeb.web.app/)
+# Configuración experimental
 # Conclusiones
 # Desafíos
 # Referencias
