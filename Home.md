@@ -88,6 +88,8 @@ Por el propósito de evaluar el método de envío de información en un entorno 
  
 <img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/f9ce4edf-af0b-438a-b62e-21adbb9d9979">
 
+Figura 6. Diagrama de simulación de envío de datos
+
 </div>
 
 Adicionalmente, se llevó a cabo la simulación en packet tracer, en la cual el sensor capta una señal, la cual es enviada a la placa donde se transmiten los datos a un led y a una laptop, va conectada a un router en el que solo pueden acceder usuarios autorizados. Los mensajes se mandan de la laptop al router pero no del router a la laptop evitando así accesos no autorizados, luego los datos pasan a un modem y de este a la nube y el los servidores donde estará almacenado. 
@@ -100,6 +102,8 @@ Ahora, como se mencionó anteriormente, la solución implementada representa 2 a
 
 <img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/d853f668-2821-4d47-add4-0c9cd990ae99">
 
+Figura 7. Interfaz principal página web
+
 </div>
 
 Adicionalmente, en la aplicación de realidad aumentada se tienen programadas distintas interfaces:
@@ -108,9 +112,15 @@ Adicionalmente, en la aplicación de realidad aumentada se tienen programadas di
 
 <img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/f148f816-1101-4aca-be6f-5a89cf5027c2">
 
+Figura 8. Ejemplo dashboard de información madre AR App
+
 <img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/467f0b78-4101-43c5-9d33-0c3f05ec1225">
 
+Figura 9. Ejemplo dashboard de información feto AR App
+
 <img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/e0192386-c0ee-4ef0-b37d-d007b470a9f3">
+
+Figura 10. Interfaz sistema de alerta AR App
 
 </div>
 
@@ -120,6 +130,8 @@ En el siguiente link se podrá acceder a la página web en donde se encuentra la
 <div align="center">
 
 <img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/ffeef80e-7f67-4b76-8f04-61817aeb4595">
+
+Figura 11. Diagrama de infraestructura
 
 </div>
 
