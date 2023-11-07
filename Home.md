@@ -74,7 +74,7 @@ Figura 5. Electrodo desechable [8]
 
 </div>
 
-La monitorización cardíaca fetal electrónica es crucial a lo largo de las tres etapas fundamentales: el embarazo, el trabajo de parto y el parto. Ofrece información valiosa sobre el bienestar del feto y permite la detección temprana de posibles complicaciones. Además, evalúa la intensidad y duración de las contracciones uterinas, lo que mejora el seguimiento de la madre en trabajo de parto [X].
+La monitorización cardíaca fetal electrónica es crucial a lo largo de las tres etapas fundamentales: el embarazo, el trabajo de parto y el parto. Ofrece información valiosa sobre el bienestar del feto y permite la detección temprana de posibles complicaciones. Además, evalúa la intensidad y duración de las contracciones uterinas, lo que mejora el seguimiento de la madre en trabajo de parto [9].
 
 La monitorización fetal externa se puede llevar a cabo de varias maneras, ya sea mediante estetoscopios especializados o sensores planos colocados en el abdomen de la madre. Estos sensores utilizan ultrasonido para registrar la frecuencia cardíaca fetal y medir las contracciones uterinas. La información recopilada se representa en sonidos audibles o gráficos, lo que permite una evaluación precisa de la salud del feto [X].
 
@@ -152,3 +152,4 @@ En la figura 11 se muestra el diagrama de infraestructura, el cual consiste inic
 * [6] https://imcolmedica.com.co/product/oximetro-de-pulso-pulsoximetro-portatil-sensor-tipo-dedo-integrado-ref-a-320/
 * [7] https://www.hospimedica.es/cuidados-criticos/articles/294756088/dinamometro-desechable-mide-contracciones-uterinas.html
 * [8] https://image.made-in-china.com/202f0j00pZLlyQRKCvkH/Disposable-Medical-Adult-Non-Woven-ECG-Electrodes.webp
+* [9] https://www.stanfordchildrens.org/es/topic/default?id=fetalmonitoring-90-P05558#:~:text=El%20monitoreo%20de%20la%20frecuencia,la%20frecuencia%20card%C3%ADaca%20del%20beb%C3%A9.
