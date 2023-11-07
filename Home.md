@@ -72,15 +72,19 @@ Figura 4. Dinamómetro desechable [7]
 
 Figura 5. Electrodo desechable [8]
 
+<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/59969474-c0d0-4c81-8d6a-e2a727f59c7d" width="250" height="250">
+
+Figura 6. Arduino Nano [9]
+
 </div>
 
-La monitorización cardíaca fetal electrónica es crucial a lo largo de las tres etapas fundamentales: el embarazo, el trabajo de parto y el parto. Ofrece información valiosa sobre el bienestar del feto y permite la detección temprana de posibles complicaciones. Además, evalúa la intensidad y duración de las contracciones uterinas, lo que mejora el seguimiento de la madre en trabajo de parto [9].
+La monitorización cardíaca fetal electrónica es crucial a lo largo de las tres etapas fundamentales: el embarazo, el trabajo de parto y el parto. Ofrece información valiosa sobre el bienestar del feto y permite la detección temprana de posibles complicaciones. Además, evalúa la intensidad y duración de las contracciones uterinas, lo que mejora el seguimiento de la madre en trabajo de parto [10].
 
-La monitorización fetal externa se puede llevar a cabo de varias maneras, ya sea mediante estetoscopios especializados o sensores planos colocados en el abdomen de la madre. Estos sensores utilizan ultrasonido para registrar la frecuencia cardíaca fetal y medir las contracciones uterinas. La información recopilada se representa en sonidos audibles o gráficos, lo que permite una evaluación precisa de la salud del feto [10].
+La monitorización fetal externa se puede llevar a cabo de varias maneras, ya sea mediante estetoscopios especializados o sensores planos colocados en el abdomen de la madre. Estos sensores utilizan ultrasonido para registrar la frecuencia cardíaca fetal y medir las contracciones uterinas. La información recopilada se representa en sonidos audibles o gráficos, lo que permite una evaluación precisa de la salud del feto [11].
 
-Sin embargo, la monitorización externa tiene limitaciones en la detección de la salud fetal durante la inmovilidad. Para superar esta limitación, se combina con la ecografía fetal en ciertas ocasiones, lo que proporciona una visión más completa de la condición del feto [10].
+Sin embargo, la monitorización externa tiene limitaciones en la detección de la salud fetal durante la inmovilidad. Para superar esta limitación, se combina con la ecografía fetal en ciertas ocasiones, lo que proporciona una visión más completa de la condición del feto [11].
 
-Además, la oximetría de pulso se realiza en áreas como dedos o lóbulos de la oreja para medir la saturación de oxígeno en la sangre del feto. Esta técnica utiliza haces de luz para detectar la absorción de luz en sangre oxigenada o desoxigenada, lo que brinda información crucial sobre la oxigenación del feto durante el proceso de gestación y parto [11].
+Además, la oximetría de pulso se realiza en áreas como dedos o lóbulos de la oreja para medir la saturación de oxígeno en la sangre del feto. Esta técnica utiliza haces de luz para detectar la absorción de luz en sangre oxigenada o desoxigenada, lo que brinda información crucial sobre la oxigenación del feto durante el proceso de gestación y parto [12].
 
 # Etapas de validación
 Por el propósito de evaluar el método de envío de información en un entorno simulado, se llevó a cabo la siguiente simulación: 
@@ -139,7 +143,7 @@ Figura 11. Diagrama de infraestructura
 
 </div>
 
-En la figura 11 se muestra el diagrama de infraestructura, el cual consiste inicialmente en el envío de información por medio analógico de parte de los sensores hacia un arduino uno. Posteriormente, el Arduino se conecta a la red a través de una interfaz de red Wi-Fi. Una vez conectado, el Arduino crea un socket, el cual se utiliza para enviar datos al socket del application server, el cual escucha las peticiones, al recibir una solicitud de entrada, la acepta y comienza la recepción de datos de los sensores. Cabe resaltar que el almacenamiento de datos se realiza en el DB Server. Luego, se crea una solicitud a la API, la cual procesa la información y envía una respuesta al firewall con el fin de garantizar la integridad de los datos, además, del lado del aplicativo web cuenta con certificados SSL/TLS y del aplicativo AR cuenta con cifrado de datos, los cuales posteriormente se dirigen a la nube para ser accedido por los clientes.
+En la figura 11 se muestra el diagrama de infraestructura, el cual consiste inicialmente en el envío de información por medio analógico de parte de los sensores hacia un arduino Nano. Posteriormente, el Arduino se conecta a la red a través de una interfaz de red Wi-Fi. Una vez conectado, el Arduino crea un socket, el cual se utiliza para enviar datos al socket del application server, el cual escucha las peticiones, al recibir una solicitud de entrada, la acepta y comienza la recepción de datos de los sensores. Cabe resaltar que el almacenamiento de datos se realiza en el DB Server. Luego, se crea una solicitud a la API, la cual procesa la información y envía una respuesta al firewall con el fin de garantizar la integridad de los datos, además, del lado del aplicativo web cuenta con certificados SSL/TLS y del aplicativo AR cuenta con cifrado de datos, los cuales posteriormente se dirigen a la nube para ser accedido por los clientes.
 
 # Desafíos
 * Un desafío crucial durante la elaboración del proyecto se encontró a la hora de la comunicación, ya que al ser un trabajo con distintas universidades, los temas de organización del tiempo y coordinación fueron complejos de manejar.
@@ -156,6 +160,7 @@ En la figura 11 se muestra el diagrama de infraestructura, el cual consiste inic
 * [6] "Oximetro de pulso (pulsoximetro), portatil sensor tipo dedo integrado, ref a 320 - imcolmedica S.A", IMCOLMEDICA S.A, 23 de octubre de 2023. https://imcolmedica.com.co/product/oximetro-de-pulso-pulsoximetro-portatil-sensor-tipo-dedo-integrado-ref-a-320/
 * [7] "Dinamómetro desechable mide contracciones uterinas", Hospimedica.es, 8 de diciembre de 2014. [En línea]. Disponible en: https://www.hospimedica.es/cuidados-criticos/articles/294756088/dinamometro-desechable-mide-contracciones-uterinas.html
 * [8] "Electrodos de ECG desechables Fabricantes y proveedores de electrodos de ECG desechables para adultos médicos - precio de fábrica - Tecnología Pray-Med". https://www.pray-med.net/others/accessories/disposable-ecg-electrodes-medical-adult.html
-* [9] "Monitoreo fetal", Stanford Medicine Children’s health. https://www.stanfordchildrens.org/es/topic/default?id=fetalmonitoring-90-P05558#:~:text=El%20monitoreo%20de%20la%20frecuencia,la%20frecuencia%20card%C3%ADaca%20del%20beb%C3%A9.
-* [10] "Monitorización cardiaca fetal electrónica", Cigna healthcare. https://www.cigna.com/es-us/knowledge-center/hw/pruebas-mdicas/monitorizacin-cardaca-fetal-electrnica-hw214546
-* [11] “Oximetría de pulso”. ATS - American Thoracic Society. [En línea]. Disponible: https://www.thoracic.org/patients/patient-resources/resources/spanish/pulse-oximetry.pdf
+* [9] “Arduino Nano - Smoothie”. Smoothie. [En línea]. Disponible: https://smoothie.com.co/products/arduino-nano.php
+* [10] "Monitoreo fetal", Stanford Medicine Children’s health. https://www.stanfordchildrens.org/es/topic/default?id=fetalmonitoring-90-P05558#:~:text=El%20monitoreo%20de%20la%20frecuencia,la%20frecuencia%20card%C3%ADaca%20del%20beb%C3%A9.
+* [11] "Monitorización cardiaca fetal electrónica", Cigna healthcare. https://www.cigna.com/es-us/knowledge-center/hw/pruebas-mdicas/monitorizacin-cardaca-fetal-electrnica-hw214546
+* [12] “Oximetría de pulso”. ATS - American Thoracic Society. [En línea]. Disponible: https://www.thoracic.org/patients/patient-resources/resources/spanish/pulse-oximetry.pdf
