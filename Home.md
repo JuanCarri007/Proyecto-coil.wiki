@@ -145,13 +145,13 @@ En la figura 11 se muestra el diagrama de infraestructura, el cual consiste inic
 # Desafíos
 # Referencias
 * [1] J.M.A López King, "Módulo COIL UCAP-Unisabana 2023-2".
-* [2] https://espanol.nichd.nih.gov/salud/temas/pregnancy/informacion/complicaciones
-* [3] https://www.who.int/es/news-room/fact-sheets/detail/maternal-mortality
-* [4] https://tdelectronica.com/producto/sensores/sensor-de-pulso-cardiaco-tzt/
-* [5] https://www.tuvoltio.com/categorias/2-electronica/1770-sensor-ultrasonido-hc-sr04
-* [6] https://imcolmedica.com.co/product/oximetro-de-pulso-pulsoximetro-portatil-sensor-tipo-dedo-integrado-ref-a-320/
-* [7] https://www.hospimedica.es/cuidados-criticos/articles/294756088/dinamometro-desechable-mide-contracciones-uterinas.html
-* [8] https://image.made-in-china.com/202f0j00pZLlyQRKCvkH/Disposable-Medical-Adult-Non-Woven-ECG-Electrodes.webp
-* [9] https://www.stanfordchildrens.org/es/topic/default?id=fetalmonitoring-90-P05558#:~:text=El%20monitoreo%20de%20la%20frecuencia,la%20frecuencia%20card%C3%ADaca%20del%20beb%C3%A9.
-* [10] https://www.stanfordchildrens.org/es/topic/default?id=fetalmonitoring-90-P05558
-* [11] https://www.thoracic.org/patients/patient-resources/resources/spanish/pulse-oximetry.pdf
+* [2] "¿Cuáles son algunas complicaciones comunes del embarazo?", Eunice Kennedy Shriver National Institute of Child Health and Human Development, 21 de abril de 2021. https://espanol.nichd.nih.gov/salud/temas/pregnancy/informacion/complicaciones
+* [3] "Mortalidad materna", World Health Organization: WHO, 22 de febrero de 2023. https://www.who.int/es/news-room/fact-sheets/detail/maternal-mortality
+* [4] "“Sensor de Pulso Cardíaco TZT” - TDElectrónica", TdElectrónica, 3 de febrero de 2023. https://tdelectronica.com/producto/sensores/sensor-de-pulso-cardiaco-tzt/
+* [5] "SENSOR ULTRASONIDO HC-SR04", TuVoltio. https://www.tuvoltio.com/categorias/2-electronica/1770-sensor-ultrasonido-hc-sr04
+* [6] "Oximetro de pulso (pulsoximetro), portatil sensor tipo dedo integrado, ref a 320 - imcolmedica S.A", IMCOLMEDICA S.A, 23 de octubre de 2023. https://imcolmedica.com.co/product/oximetro-de-pulso-pulsoximetro-portatil-sensor-tipo-dedo-integrado-ref-a-320/
+* [7] "Dinamómetro desechable mide contracciones uterinas", Hospimedica.es, 8 de diciembre de 2014. [En línea]. Disponible en: https://www.hospimedica.es/cuidados-criticos/articles/294756088/dinamometro-desechable-mide-contracciones-uterinas.html
+* [8] "Electrodos de ECG desechables Fabricantes y proveedores de electrodos de ECG desechables para adultos médicos - precio de fábrica - Tecnología Pray-Med". https://www.pray-med.net/others/accessories/disposable-ecg-electrodes-medical-adult.html
+* [9] "Monitoreo fetal", Stanford Medicine Children’s health. https://www.stanfordchildrens.org/es/topic/default?id=fetalmonitoring-90-P05558#:~:text=El%20monitoreo%20de%20la%20frecuencia,la%20frecuencia%20card%C3%ADaca%20del%20beb%C3%A9.
+* [10] "Monitorización cardiaca fetal electrónica", Cigna healthcare. https://www.cigna.com/es-us/knowledge-center/hw/pruebas-mdicas/monitorizacin-cardaca-fetal-electrnica-hw214546
+* [11] “Oximetría de pulso”. ATS - American Thoracic Society. [En línea]. Disponible: https://www.thoracic.org/patients/patient-resources/resources/spanish/pulse-oximetry.pdf
