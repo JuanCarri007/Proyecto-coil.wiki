@@ -72,6 +72,10 @@ Figura 5. Electrodo desechable [8]
 
 Figura 6. Arduino Nano [9]
 
+<img src="https://github.com/JuanCarri007/Proyecto-coil/assets/71296301/fe4983ea-730a-46ab-b137-c1dcc90e20e2" width="250" height="250">
+
+Figura 7. Sensor de temperatura referencia MLX90614 [13]
+
 </div>
 
 La monitorización cardíaca fetal electrónica es crucial a lo largo de las tres etapas fundamentales: el embarazo, el trabajo de parto y el parto. Ofrece información valiosa sobre el bienestar del feto y permite la detección temprana de posibles complicaciones. Además, evalúa la intensidad y duración de las contracciones uterinas, lo que mejora el seguimiento de la madre en trabajo de parto [10].
@@ -171,3 +175,4 @@ Figura 12. Acta de reunión
 * [10] "Monitoreo fetal", Stanford Medicine Children’s health. https://www.stanfordchildrens.org/es/topic/default?id=fetalmonitoring-90-P05558#:~:text=El%20monitoreo%20de%20la%20frecuencia,la%20frecuencia%20card%C3%ADaca%20del%20beb%C3%A9.
 * [11] "Monitorización cardiaca fetal electrónica", Cigna healthcare. https://www.cigna.com/es-us/knowledge-center/hw/pruebas-mdicas/monitorizacin-cardaca-fetal-electrnica-hw214546
 * [12] “Oximetría de pulso”. ATS - American Thoracic Society. [En línea]. Disponible: https://www.thoracic.org/patients/patient-resources/resources/spanish/pulse-oximetry.pdf
+* [13] “Sensor de temperatura infrarrojo sin contacto MLX90614 GY-906 para Arduino - Tecnopura”. Tecnopura. [En línea]. Disponible: https://www.tecnopura.com/producto/sensor-de-temperatura-infrarrojo-sin-contacto-mlx90614-gy-906-para-arduino/
