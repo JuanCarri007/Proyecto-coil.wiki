@@ -18,8 +18,6 @@ Así mismo, cabe resaltar que el problema se aborda durante el trabajo de parto.
 Ahora, teniendo en cuenta que el objetivo principal es el desarrollo de una solución que mejore la monitorización remota en embarazos de alto riesgo durante el trabajo de parto se definieron distintas variables a controlar para el diseño de la solución:
 > * Frecuencia cardiaca del feto y de la madre.
 > * Presión sanguínea.
-> * Posición del bebé.
-> * Contracciones.
 > * Oxígeno en sangre.
 
 Cabe resaltar que, el manejo y diagnóstico de embarazos de alto riesgo y la atención correspondiente durante el trabajo de parto son cuestiones críticas en la salud, a pesar de los avances médicos y tecnológicos, la tasa alta de mortalidad en embarazos se atribuye en la atención efectiva de embarazos complicados, según la OMS, en 2020 al día murieron casi 800 mujeres por causas relacionadas al embarazo y partos [3].
@@ -37,11 +35,9 @@ La implementación de sensores, realidad aumentada, una plataforma web y un sist
 # Etapas de desarrollo
 Para comenzar con la etapa de desarrollo de la solución, se definieron los componentes necesarios para la implementación:
 Primero se definieron los valores para definir estadísticas importantes en el proceso:
-> * Contracciones de la madre.
 > * Temperatura corporal.
 > * Ritmo cardiaco.
 > * Oxígeno en sangre.
-> * Posición del bebé.
 > * Tiempo de parto.
 
 Posteriormente, se definieron los sensores comerciales que suplan las necesidades:
